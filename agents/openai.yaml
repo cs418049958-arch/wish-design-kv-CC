@@ -1,0 +1,13 @@
+interface:
+  display_name: wish-design-kv-CC
+  short_description: "Create copyable Chinese KV and PDP Image2 prompts."
+  default_prompt: "Use $wish-design-kv-cc to return Chinese Image2 prompts only, with one copyable text block per direction."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
